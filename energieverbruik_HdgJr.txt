@@ -3,13 +3,13 @@
 	Verbruik elektriciteit: 1357 kWh
 	Verbruik water: 113 m3
 2026
-	Geschat gas: 992 m3
-	Geschat elektriciteit: 1449 kWh
-	Geschat water: 101 m3
+	Geschat gas: 1044 m3
+	Geschat elektriciteit: 1427 kWh
+	Geschat water: 114 m3
 Verschil verbruik
-	Gas: -94 m3 (EUR -113)
-	Elektriciteit: 92 kWh (EUR 25)
-	Water: -12 m3 (EUR -12)
+	Gas: -42 m3 (EUR -50)
+	Elektriciteit: 70 kWh (EUR 19)
+	Water: 0 m3 (EUR 1)
 Bedragen
 	Tarieven: [gas 1.21 / m3] [ele 0.27 / kWh] [wat 1.02 / m3]
-	Maandbedrag: EUR 155
+	Maandbedrag: EUR 159
